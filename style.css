@@ -1,0 +1,418 @@
+body{
+    margin:0;
+    padding:0;
+
+    font-family:Georgia, serif;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("nana.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    color:white;
+}
+
+.contenedor{
+
+    width:85%;
+    max-width:760px;
+
+    background:rgba(255,255,255,.93);
+
+    color:#333;
+
+    padding:45px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.45);
+
+    animation:aparecer .8s;
+
+}
+
+h1{
+
+    color:#d84b78;
+
+    font-size:46px;
+
+    margin-bottom:20px;
+
+}
+
+p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+button{
+
+    margin-top:25px;
+
+    background:#d84b78;
+
+    color:white;
+
+    border:none;
+
+    border-radius:16px;
+
+    padding:16px 38px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.30s;
+
+}
+
+button:hover{
+
+    background:#bf3e69;
+
+    transform:scale(1.08);
+
+}
+
+.barra{
+
+    width:100%;
+
+    height:26px;
+
+    background:#e6e6e6;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-top:25px;
+
+}
+
+#progreso{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(
+    90deg,
+    #ff80ab,
+    #d84b78
+    );
+
+    transition:width .3s;
+
+}
+
+#porcentaje{
+
+    margin-top:18px;
+
+    color:#d84b78;
+
+    font-weight:bold;
+
+    font-size:24px;
+
+}
+
+#estado{
+
+    margin-top:12px;
+
+    font-style:italic;
+
+}
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0px);
+
+}
+
+}
+
+#lluvia{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:1;
+
+}
+
+.fruta{
+
+    position:absolute;
+
+    font-size:28px;
+
+    animation:caer linear forwards;
+
+}
+
+@keyframes caer{
+
+0%{
+
+transform:translateY(-60px) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+#pantalla3{
+
+    background:#fffdf8;
+
+    color:#4a3d46;
+
+    max-width:700px;
+
+    width:90%;
+
+    padding:70px 70px 50px 90px;
+
+    border-left:8px solid #ff8db3;
+
+    border-radius:15px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.35);
+
+    background-image:
+    repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 34px,
+        #dbeeff 35px,
+        transparent 36px
+    );
+
+}
+
+/* esquina doblada */
+
+#pantalla3::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+right:0;
+
+width:65px;
+
+height:65px;
+
+background:
+
+linear-gradient(
+135deg,
+#ececec 50%,
+transparent 50%
+);
+
+box-shadow:
+-3px 3px 10px rgba(0,0,0,.15);
+
+}
+
+
+/* clip */
+
+#pantalla3::before{
+
+content:"📎";
+
+position:absolute;
+
+top:15px;
+
+left:18px;
+
+font-size:36px;
+
+transform:rotate(-15deg);
+
+}
+
+
+/* texto */
+
+#textoCarta{
+
+    text-align:justify;
+
+    font-size:20px;
+
+    line-height:38px;
+
+    white-space:pre-line;
+
+    margin-top:20px;
+
+    color:#4a3d46;
+
+}
+
+/* firma */
+
+.firma{
+
+    margin-top:35px;
+
+    text-align:right;
+
+    font-size:25px;
+
+    font-style:italic;
+
+    color:#c95d86;
+
+}
+
+#pantalla3::before{
+
+    content:"🎀";
+
+    position:absolute;
+
+    top:-22px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:42px;
+
+}
+
+#pantalla3::after{
+
+    content:"🌸";
+
+    position:absolute;
+
+    bottom:18px;
+
+    right:20px;
+
+    font-size:24px;
+
+    opacity:.8;
+
+}
+
+.decoracion{
+
+    text-align:center;
+
+    font-size:30px;
+
+    margin-top:25px;
+
+    margin-bottom:10px;
+
+}
+
+#fotoFinal{
+
+    width:260px;
+
+    display:block;
+
+    margin:30px auto;
+
+    border-radius:18px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+    transition:.4s;
+
+}
+
+#fotoFinal:hover{
+
+    transform:scale(1.03);
+
+}
+
+.fraseFinal{
+
+    text-align:center;
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    color:#c95d86;
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+#pantallaFinal{
+
+    text-align:center;
+
